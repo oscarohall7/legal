@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prometheus Privacy Policy</title><style>body{max-width:680px;margin:40px auto;padding:0 20px;font-family:-apple-system,Segoe UI,sans-serif;line-height:1.6;color:#1c1a20}
+h1{letter-spacing:-.02em}h2{margin-top:2em}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+@media(prefers-color-scheme:dark){body{background:#0c0a10;color:#efeaf1}td,th{border-color:#333}a{color:#ff7a52}}</style></head><body><h1>Prometheus Privacy Policy</h1>
+<strong>Effective date:</strong> [DATE — set on publication]
+<strong>Version:</strong> 2026-07-v1 (draft — pending founder and legal review)
+<p>Prometheus is operated by <strong>Cavallo AI</strong> ("we", "us"). This policy explains what personal data the Prometheus app collects, why, and the rights you have over it. We wrote it to be readable; if anything is unclear, email us and we'll explain.</p>
+<strong>Contact (data controller):</strong> Cavallo AI — oscar@cavalloai.com
+<h2>The short version</h2>
+<ul><li>You tell Prometheus what you eat; we use AI to turn that into nutrition numbers and</li></ul>  coaching. That means we process <strong>health-related data</strong> (your food logs, weight, goals)
+  — only to run the service for you, never to sell or advertise.
+<ul><li>Your data lives in our database in <strong>Sydney, Australia</strong> (Supabase).</li><li>Food text sent to our AI provider (Google Gemini) is <strong>de-identified</strong> — it never</li></ul>  includes your name, email, or account identity.
+<ul><li>We don't sell your data. We don't use third-party advertising or tracking.</li><li>You can export or delete everything, and withdraw consent, at any time.</li></ul>
+<h2>What we collect and why</h2>
+<table>
+<tr><th>Data</th><th>Examples</th><th>Why (purpose)</th><th>Legal basis</th></tr>
+<tr><td>Account</td><td>Apple/Google sign-in identifier, email, username</td><td>Sign you in, keep your data across devices</td><td>Contract</td></tr>
+<tr><td>Health & diet data</td><td>Food logs, calories/macros, weight entries, goals, dietary restrictions, allergens</td><td>The core service: tracking, targets, meal planning, coaching</td><td><strong>Explicit consent</strong></td></tr>
+<tr><td>Profile settings</td><td>Units, energy display, notification preference</td><td>Run the app the way you set it</td><td>Contract</td></tr>
+<tr><td>Purchase data</td><td>Subscription status, transaction identifiers (via RevenueCat; we never see card numbers)</td><td>Unlock your subscription, support billing issues</td><td>Contract</td></tr>
+<tr><td>Usage analytics (optional)</td><td>Screens viewed, feature usage, funnel events — tied to a random user ID, never food text</td><td>Improve the product</td><td><strong>Consent (optional toggle)</strong></td></tr>
+<tr><td>Crash & performance data</td><td>Error reports, app performance (via Sentry), scrubbed of personal content</td><td>Keep the app working</td><td>Legitimate interest</td></tr>
+</table>
+We do <strong>not</strong> collect: your contacts, location, photos (unless a future feature asks and
+you agree), advertising identifiers, or anything for ad targeting.
+<h2>AI processing</h2>
+<p>When you log food or generate meals, the text of your request (e.g. "large Big Mac meal and a KitKat") plus de-identified context (calorie targets, dietary restrictions) is sent to <strong>Google Gemini</strong> for interpretation. This payload deliberately excludes your identity — no name, email, or user ID accompanies it. Nutrition answers are also assembled from licensed databases and public sources. AI output is an <strong>estimate</strong>, not a measurement.</p>
+<h2>Where your data lives and who touches it</h2>
+<ul><li><strong>Supabase</strong> (database & authentication) — hosted in Sydney, Australia.</li><li><strong>Google Gemini</strong> (AI processing) — de-identified food text only.</li><li><strong>RevenueCat</strong> (subscription management) — purchase state and a pseudonymous user ID.</li><li><strong>Sentry</strong> (crash reporting) — technical error data, personal content scrubbed.</li><li><strong>PostHog</strong> (analytics, only if you opt in) — pseudonymous usage events.</li><li><strong>Apple</strong> (sign-in, payments, notifications) per your device settings.</li></ul>
+These providers process data on our instructions under their own data-processing terms.
+Some are located outside your country; where GDPR applies, transfers rely on standard
+contractual clauses or adequacy decisions.
+<h2>Retention and deletion</h2>
+<p>Your data is kept while your account exists. Delete your account (in-app or by emailing us) and we delete your personal data from production systems within 30 days, except minimal records we're legally required to keep (e.g. purchase records for tax law).</p>
+<h2>Your rights</h2>
+<p>Wherever you live, we honour the GDPR standard: access, export (portable copy), correction, deletion, restriction, objection, and <strong>withdrawing consent at any time</strong> (the app then stops the related processing; the service may not function without the required health-data consent). Email oscar@cavalloai.com — we respond within 30 days. You may also complain to your local data-protection authority.</p>
+<h2>Not medical advice — and a note on safety</h2>
+<p>Prometheus provides general wellness information, **not medical advice, diagnosis, or treatment**. It is not intended for the treatment of eating disorders; the app enforces a minimum daily calorie floor and will not generate extreme-deficit plans. If you have a medical condition or history of disordered eating, consult a health professional before using calorie-tracking software.</p>
+<h2>Age</h2>
+<p>Prometheus is for adults <strong>18 and over</strong>. We do not knowingly collect data from anyone under 18; onboarding checks age and refuses under-18 sign-ups.</p>
+<h2>Changes</h2>
+<p>We'll notify you in-app of material changes and ask again for consent where required. Prior versions remain available on request. </p></body></html>
